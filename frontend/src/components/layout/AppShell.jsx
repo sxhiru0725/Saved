@@ -55,7 +55,7 @@ const AppShell = () => {
               >
                 <img
                   src={theme === 'dark' ? darkLogo : lightLogo}
-                  alt="MGMS Logo"
+                  alt="Saved Logo"
                   className="h-12 md:h-14 w-auto"
                 />
               </Link>
@@ -185,14 +185,14 @@ const AppShell = () => {
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-8">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
             <p className="text-sm text-slate-600 dark:text-gray-400">
-              Creation by{' '}
+              Developed by{' '}
               <span className="font-medium text-luxury-indigo dark:text-luxury-glow">
-                Dehan Nimna Sandadiya
+                Sahiru Imadith
               </span>
             </p>
             <div className="flex items-center gap-6">
               <a
-                href="https://github.com/DehanNimnaSandadiya"
+                href="https://github.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-slate-500 dark:text-gray-400 hover:text-luxury-indigo dark:hover:text-luxury-glow transition-colors"
@@ -212,7 +212,7 @@ const AppShell = () => {
                 </svg>
               </a>
               <a
-                href="https://www.linkedin.com/in/dehannimnasandadiya/"
+                href="https://www.linkedin.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-slate-500 dark:text-gray-400 hover:text-luxury-indigo dark:hover:text-luxury-glow transition-colors"

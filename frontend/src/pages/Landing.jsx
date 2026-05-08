@@ -86,7 +86,7 @@ const Landing = () => {
               <Link to="/landing" className="hover:opacity-80 transition-opacity">
                 <img
                   src={theme === 'dark' ? darkLogo : lightLogo}
-                  alt="MGMS Logo"
+                  alt="Saved Logo"
                   className="h-12 md:h-14 w-auto"
                 />
               </Link>
@@ -226,7 +226,7 @@ const Landing = () => {
               Experience the Difference
             </h2>
             <p className="text-xl text-slate-600 dark:text-gray-400 mb-8 max-w-2xl mx-auto">
-              Join professionals who trust MGMS for their media management
+              Join professionals who trust Saved for their media management
               needs.
             </p>
             <Link to="/register">
@@ -244,14 +244,14 @@ const Landing = () => {
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-slate-600 dark:text-gray-400 text-sm">
-              Creation by{' '}
+              Developed by{' '}
               <span className="text-luxury-indigo dark:text-luxury-glow font-medium">
-                Dehan Nimna Sandadiya
+                Sahiru Imadith
               </span>
             </p>
             <div className="flex items-center gap-6">
               <a
-                href="https://github.com/DehanNimnaSandadiya"
+                href="https://github.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-slate-500 dark:text-gray-400 hover:text-luxury-indigo dark:hover:text-luxury-glow transition-colors"
@@ -260,7 +260,7 @@ const Landing = () => {
                 <Github className="w-5 h-5" />
               </a>
               <a
-                href="https://www.linkedin.com/in/dehannimnasandadiya/"
+                href="https://www.linkedin.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-slate-500 dark:text-gray-400 hover:text-luxury-indigo dark:hover:text-luxury-glow transition-colors"

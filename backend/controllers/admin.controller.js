@@ -320,7 +320,7 @@ export const downloadAnalyticsReport = asyncHandler(async (req, res) => {
   ]);
 
   const timestamp = new Date().toISOString();
-  let report = 'MGMS Analytics Report\n';
+  let report = 'Saved Analytics Report\n';
   report += `Generated: ${timestamp}\n\n`;
   report += 'Users:\n';
   report += `- Total Users: ${totalUsers}\n`;

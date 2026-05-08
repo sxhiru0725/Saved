@@ -6,7 +6,7 @@ export const ensureAdminUser = async () => {
     return;
   }
 
-  const adminEmail = 'adminmgms@gmail.com';
+  const adminEmail = 'adminsaved@gmail.com';
   const adminPassword = 'admin1234';
 
   try {
@@ -15,7 +15,7 @@ export const ensureAdminUser = async () => {
     if (!existingAdmin) {
       const passwordHash = await bcrypt.hash(adminPassword, 12);
       const admin = new User({
-        name: 'MGMS Admin',
+        name: 'Saved Admin',
         email: adminEmail,
         passwordHash,
         role: 'admin',

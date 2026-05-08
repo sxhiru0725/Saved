@@ -1,4 +1,4 @@
-# MGMS - Media Gallery Management System
+# Saved - Media Gallery Management System
 
 A full-stack web application for managing and organizing media files. Built with React, Node.js, Express, and MongoDB.
 
@@ -53,7 +53,7 @@ A full-stack web application for managing and organizing media files. Built with
 1. Clone the repository:
 ```bash
 git clone <repository-url>
-cd MGMS
+cd Saved
 ```
 
 2. Install dependencies:
@@ -100,7 +100,7 @@ This runs both backend (port 5000) and frontend (port 3000).
 ## Project Structure
 
 ```
-MGMS/
+Saved/
 ├── backend/
 │   ├── controllers/     # Route handlers
 │   ├── models/          # Mongoose models
@@ -195,7 +195,6 @@ MIT
 
 ## Author
 
-Created by **Dehan Nimna Sandadiya**
+Developed by **Sahiru Imadith**
 
-- GitHub: [@DehanNimnaSandadiya](https://github.com/DehanNimnaSandadiya)
-- LinkedIn: [dehannimnasandadiya](https://www.linkedin.com/in/dehannimnasandadiya/)
+

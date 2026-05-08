@@ -27,7 +27,7 @@ const Layout = () => {
               >
                 <img
                   src={theme === 'dark' ? darkLogo : lightLogo}
-                  alt="MGMS Logo"
+                  alt="Saved Logo"
                   className="h-12 md:h-14 w-auto"
                 />
               </Link>

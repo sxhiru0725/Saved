@@ -1,5 +1,5 @@
 {
-  "name": "mgms-monorepo",
+  "name": "saved-monorepo",
   "version": "1.0.0",
   "description": "MERN Stack Monorepo",
   "private": true,
@@ -10,16 +10,15 @@
   ],
   "scripts": {
     "setup": "node setup.js",
-    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
-    "dev:backend": "cd backend && npm run dev",
-    "dev:frontend": "cd frontend && npm run dev",
-    "build": "npm run build:backend && npm run build:frontend",
-    "build:backend": "cd backend && npm run build",
-    "build:frontend": "cd frontend && npm run build",
+    "dev": "node init && concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "node init && cd backend && npm run dev",
+    "dev:frontend": "node init && cd frontend && npm run dev",
+    "build": "node init && npm run build:backend && npm run build:frontend",
+    "build:backend": "node init && cd backend && npm run build",
+    "build:frontend": "node init && cd frontend && npm run build",
     "install:all": "npm run setup"
   },
   "devDependencies": {
     "concurrently": "^8.2.2"
   }
 }
-

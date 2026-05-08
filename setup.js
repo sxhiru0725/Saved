@@ -8,7 +8,7 @@ import { dirname, join } from 'path';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
-console.log('🚀 Starting MGMS setup...\n');
+console.log('🚀 Starting Saved setup...\n');
 
 try {
   console.log('📦 Installing root dependencies...');
